@@ -1,3 +1,11 @@
+![Facet](docs/cover.svg)
+
+<p><b>Build generative user interfaces: let models answer with real, interactive UI.</b></p>
+
+> Facet is our build of [OpenUI](https://github.com/thesysdev/openui) by Thesys Inc., under its MIT licence. Changed here (December 2026): the name and this header. Everything below is the original project's README, and product names inside the code are unchanged. All credit for the software goes to the original authors.
+
+---
+
 <div align="center">
 
 <a href="https://www.burnthechat.com/?utm_source=github&utm_medium=readme&utm_campaign=burn_the_chat" target="_blank" rel="noopener noreferrer">
